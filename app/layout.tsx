@@ -14,7 +14,7 @@ export default function RootLayout({
       <body>
         <Theme>
           <Navbar></Navbar>
-          <main>
+          <main className="p-5">
             {children}
           </main>
         </Theme>

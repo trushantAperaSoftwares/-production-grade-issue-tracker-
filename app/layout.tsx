@@ -1,4 +1,5 @@
-
+import "@radix-ui/themes/styles.css";
+import { Theme } from "@radix-ui/themes";
 import Navbar from "./components/Navbar";
 import "./globals.css";
 
@@ -11,10 +12,12 @@ export default function RootLayout({
     <html lang="en">
 
       <body>
-        <Navbar></Navbar>
-        <main>
-          {children}
-        </main>
+        <Theme>
+          <Navbar></Navbar>
+          <main>
+            {children}
+          </main>
+        </Theme>
       </body>
     </html>
   );
